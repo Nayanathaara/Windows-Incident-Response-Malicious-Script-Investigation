@@ -51,7 +51,7 @@ The script executed multiple native Windows commands to collect information abou
 
 A detailed walkthrough of the investigation, supporting evidence, screenshots, and incident analysis is available in the accompanying Incident Report.
 
-**[View Incident Response Report](incident-report.md)**
+**[View Incident Response Report](Incident-Response-Report.md)**
 
 ## Lessons Learned
 
